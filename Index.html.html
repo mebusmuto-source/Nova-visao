@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Nova Visão</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: serif;
+        }
+
+        header {
+            position: fixed;
+            width: 100%;
+            background: #0a3d62;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 40px;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #f6b93b;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)),
+            url('https://images.unspla sh.com/photo-1522202176988-66273c2fd55f');
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: #f6b93b;
+            padding: 12px 25px;
+            text-decoration: none;
+            color: black;
+            border-radius: 5px;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #25D366;
+            color: white;
+        }
+
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #f1f1f1;
+            padding: 20px;
+            width: 250px;
+            border-radius: 8px;
+        }
+
+        .cta {
+            background: #3c6382;
+            color: white;
+        }
+
+        footer {
+            background: #0a3d62;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .formulario {
+            max-width: 500px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        fieldset {
+            border: 2px solid #0a3d62;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: left;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #0a3d62;
+            padding: 0 10px;
+        }
+
+        .formulario input,
+        .formulario select,
+        .formulario textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .formulario textarea {
+            resize: none;
+            height: 100px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Nova Visão</div>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#inscricao">Inscrição</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Construa o seu futuro com tecnologia</h1>
+        <p>Formação prática para jovens que querem aprender e crescer.</p>
+        <a href="#inscricao" class="btn">Inscrever-se</a>
+    </div>
+</section>
+
+<section id="sobre">
+    <h2>Sobre o Projeto</h2>
+    <p>
+        O Projeto Nova Visão promove formação tecnológica e profissional
+        para jovens, preparando-os para o mercado de trabalho.
+    </p>
+</section>
+
+<section id="cursos">
+    <h2>Nossos Cursos</h2>
+
+    <div class="container">
+        <div class="card">
+            <h3>Informática Básica</h3>
+            <p>Aprenda computador do zero até nível profissional.</p>
+        </div>
+
+        <div class="card">
+            <h3>Desenvolvimento Web</h3>
+            <p>Crie sites modernos usando HTML, CSS e PHP.</p>
+        </div>
+
+        <div class="card">
+            <h3>Design Gráfico</h3>
+            <p>Criação de artes para redes sociais e impressão.</p>
+        </div>
+    </div>
+</section>
+
+<section id="inscricao">
+    <h2>Formulário de Inscrição</h2>
+
+    <form class="formulario">
+
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <input type="text" name="nome" placeholder="Nome completo" required title="Campo obrigatorio" min=" 10" max="50">
+            <input type="tel" name="telefone" placeholder="Telefone / WhatsApp"  min="9" required title="Campo obrigatorio">
+            <input type="email" name="email" placeholder="Email" required title="Campo obrigatorio">
+        </fieldset>
+
+        <fieldset>
+            <legend>Informações do Curso</legend>
+
+            <select name="curso" required>
+                <option value="">Escolha o curso</option>
+                <option>Informática Básica</option>
+                <option     >Desenvolvimento Web</option>
+                <option>Design Gráfico</option>
+            </select>
+
+            <textarea name="mensagem" placeholder="Motivação (opcional)"></textarea>
+        </fieldset>
+
+        <button type="submit" class="btn">Enviar Inscrição</button>
+
+    </form>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <a href="https://wa.me/245955493724" target="_blank" class="btn">
+        Falar no WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Projeto Nova Visão <br> 
+    Dingana Badinca</p>
+</footer>
+
+</body>
+</html>
